@@ -6,7 +6,8 @@
 
 <p align="center">
   A CPU temperature and power profile widget for the Omarchy bar.<br />
-  Free and open source (MIT), from <a href="https://grmlin.org">Grmlin</a>.
+  Free and open source (MIT), from <a href="https://grmlin.org">Grmlin</a>.<br />
+  Made by <a href="https://github.com/clarkesp">clarkesp</a> on GitHub.
 </p>
 
 ![The CPU Boss drop-down in the Omarchy bar](preview.png)
@@ -105,7 +106,7 @@ CPU's factory limits back, with `bin/uninstall` in the app's folder.
 
 ## More from Grmlin
 
-This tool is made by the person behind [Grmlin](https://grmlin.org): free, open-source
+This tool is made by [clarkesp](https://github.com/clarkesp), the person behind [Grmlin](https://grmlin.org): free, open-source
 starter kits for people building software on their own. Everything is MIT
 licensed, with no paid tier.
 
